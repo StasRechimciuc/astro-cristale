@@ -9,6 +9,10 @@ Ești un astronaut: adună toate cristalele de pe fiecare planetă și ajungi la
 
 [Prezentare_Astro_Cristale.pptx](Prezentare_Astro_Cristale.pptx)
 
+## Darea de seamă
+
+[Darea_de_seama_Astro_Cristale.pdf](Darea_de_seama_Astro_Cristale.pdf)
+
 ## Rulare
 
 Necesită Python 3.9 sau mai nou.
