@@ -5,6 +5,10 @@
 Platformer 2D realizat în Python cu biblioteca **PyGame**.
 Ești un astronaut: adună toate cristalele de pe fiecare planetă și ajungi la ușă înainte să expire timpul.
 
+## Demo
+
+[Demo_Astro_Cristale.mp4](Demo_Astro_Cristale.mp4), un minut de joc pe toate cele 3 planete
+
 ## Prezentare
 
 [Prezentare_Astro_Cristale.pptx](Prezentare_Astro_Cristale.pptx)

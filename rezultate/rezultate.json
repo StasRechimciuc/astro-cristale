@@ -1,5 +1,12 @@
 [
   {
+    "nume": "stas",
+    "scor": 443,
+    "nivel": 3,
+    "victorie": true,
+    "data": "2026-12-02 21:33"
+  },
+  {
     "nume": "mmm",
     "scor": 427,
     "nivel": 3,
@@ -12,6 +19,13 @@
     "nivel": 3,
     "victorie": true,
     "data": "2026-11-25 11:29"
+  },
+  {
+    "nume": "stas",
+    "scor": 359,
+    "nivel": 3,
+    "victorie": false,
+    "data": "2026-12-02 21:36"
   },
   {
     "nume": "mmm",
