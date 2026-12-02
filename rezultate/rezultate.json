@@ -1,0 +1,44 @@
+[
+  {
+    "nume": "mmm",
+    "scor": 427,
+    "nivel": 3,
+    "victorie": true,
+    "data": "2026-11-25 15:04"
+  },
+  {
+    "nume": "vvv",
+    "scor": 413,
+    "nivel": 3,
+    "victorie": true,
+    "data": "2026-11-25 11:29"
+  },
+  {
+    "nume": "mmm",
+    "scor": 306,
+    "nivel": 3,
+    "victorie": false,
+    "data": "2026-11-25 15:04"
+  },
+  {
+    "nume": "mmm",
+    "scor": 206,
+    "nivel": 2,
+    "victorie": false,
+    "data": "2026-11-25 15:03"
+  },
+  {
+    "nume": "stas",
+    "scor": 198,
+    "nivel": 2,
+    "victorie": false,
+    "data": "2026-12-02 15:42"
+  },
+  {
+    "nume": "vvv",
+    "scor": 40,
+    "nivel": 1,
+    "victorie": false,
+    "data": "2026-11-25 11:30"
+  }
+]
